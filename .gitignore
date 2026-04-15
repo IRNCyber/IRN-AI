@@ -1,0 +1,14 @@
+# Node
+node_modules/
+frontend/node_modules/
+
+# Python
+.venv/
+__pycache__/
+
+# Env
+.env
+
+# Build
+dist/
+.next/
